@@ -33,45 +33,41 @@ The application has the following features:
 
 ### Black Box Tests on Menu Choice
 
-You need to test all the valid choices in the menu such as 1 to 5 and a values < 1 and > 5, and
-a value that is not a valid integer.
-
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Menu Choice | choice = 1 | Add Song Called | Add Song called | ok |
-| Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok |
-| Menu Choice | choice = 3 | Print All Song Called | Print All called | ok |
-| Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok |
-| Menu Choice | choice = 5 | Quit App | Quit App | ok |
-| Menu Choice | choice = 0 | Error Message | Error Message | and try again |
-| Menu Choice | choice = 6 | Error Message | Error Message | and try again |
-| Menu Choice | choice = "one" | Error Message | Error Message | and try again |
+| Menu Choice | choice = 1 | Add Song Called | Add Song called | asks for the users input three times as expected |
+| Menu Choice | choice = 2 | Delete Song Called | Delete Song called | Asks for the user to choose a song to delete and removes it from the list |
+| Menu Choice | choice = 3 | Print All Song Called | Print All called | Prints all songs in the list as expected |
+| Menu Choice | choice = 4 | List Top Songs | List Top Songs Called | The user inputs a number and uses that to display songs with a higher count |
+| Menu Choice | choice = 5 | Quit App | Displays the table again. On 2nd try it quits the program | Unsure why it doesn't quit the first time around |
+| Menu Choice | choice = 0 | Error Message | Displays the table again | and try again |
+| Menu Choice | choice = 6 | Error Message | Displays the table again | and try again |
+| Menu Choice | choice = "one" | Error Message | "That is not a valid integer number!" | and try again |
 
 ### Black Box Tests on Add Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Add Song | title="Title"<br/>artist="Artist"<br/>plays=99999 | Song added |  |  |
+| Add Song | title="ocean eyes"<br/>artist="Billie Eilish"<br/>plays=974696999 | Song added | Song was added to the list | Working is intended |
 
 ### Black Box Tests on Remove Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Remove Song | id = 3 | Song 3 removed |  |  |
-| Remove Song | id = 33 | Error Message |  |  |
+| Remove Song | "Coast" | Coast removed from song list | Song removed  | Song is removed from the list. |
+| Remove Song | "cost" | Error Message | "song could not be found" Moves on  | Continues with the code after not finding the song |
 
 ### Black Box Tests on Print Songs
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Print All | choice=3 | 10 Songs Printed |   |   |
-| Print Top Songs | plays = 1,000,000 | 2 Songs Printed |   |   |
-| Print Top Songs | plays = 0 | 10 Songs Printed |   |   |
-| Print Top Songs | plays = 1,000,000,000 | 0 Songs Printed |   |   |
+| Print All Songs | choice = 3 | 10 Songs Printed | All 10 Songs Printed | Working as intended.  |
+| Print Top Songs | plays = 100000000 | 6 Songs Printed | 6 Songs Printed  | All songs over the inputted play count were printed  |
+| Print Top Songs | plays = 0 | 10 Songs Printed | 10 Songs Printed  | All songs above 0. All printed  |
+| Print Top Songs | plays = 2000000000 | 0 Songs Printed | 0 Songs Printed  | No song above 2 billion. None printed  |
 
 ## Evaluation
-The student should add five limitations or useful extensions that could be added to the application
 
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Limitation | The quit app choice has to be selected twice for it to close the application.
+2. Improvement | Have the numbers printed with commas.
+3. Extension | Have the songs sorted in order by the number of plays.
+4. Extension | Give songs an ID number to easily identify them.
+5. Improvement | Have a better way to print the songs. For example, in a table.
 
