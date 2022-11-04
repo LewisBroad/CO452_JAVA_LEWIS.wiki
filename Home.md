@@ -20,16 +20,16 @@ The application has the following features:
 ![Main Menu Screenshot](https://github.com/LewisBroad/CO452_JAVA_LEWIS/blob/main/images/main%20menu.jpg)
 
 ### Main Menu Print All Songs
-![Print All Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintAllSongs.png)
+![Print All Songs Screenshot](https://github.com/LewisBroad/CO452_JAVA_LEWIS/blob/main/images/All%20Songs.jpg)
 
 ### Add Song
-![Add Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/AddSong.png)
+![Add Song Screenshot](https://github.com/LewisBroad/CO452_JAVA_LEWIS/blob/main/images/Add%20Song.jpg)
 
 ### Delete Song
-![Delete Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/DeleteSong.png)
+![Delete Song Screenshot](https://github.com/LewisBroad/CO452_JAVA_LEWIS/blob/main/images/Deleting%20a%20song.jpg)
 
 ### Print Top Songs
-![Print Top Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintTopSongs.png)
+![Print Top Songs Screenshot](https://github.com/LewisBroad/CO452_JAVA_LEWIS/blob/main/images/Top%20Songs.jpg)
 
 ### Black Box Tests on Menu Choice
 
